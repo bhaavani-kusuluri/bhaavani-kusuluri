@@ -1,60 +1,65 @@
-![Bhaavani's GitHub Banner](github-banner.png.jpeg)
+<h1 align="center">Hi 👋, I'm Bhaavani</h1>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;BTech+AIML+Student;Aspiring+Python+Full+Stack+Developer;Always+Learning%2C+Always+Building!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;BTech+AIML+Student;Aspiring+Python+Full+Stack+Developer;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 </p>
-Hi there, I'm Bhaavani! 👋
 
-🎓 BTech Student | Artificial Intelligence & Machine Learning
+<h3 align="center">🎓 BTech Student | Artificial Intelligence & Machine Learning</h3>
 
-💻 Aspiring Python Full Stack Developer
+---
 
-🙋‍♀️ About Me
+## 🙋‍♀️ About Me
 
-- 🎓 I'm currently pursuing BTech in AIML.
-- 🌱 Learning Python Full Stack Development.
-- 💡 Interested in Artificial Intelligence, Machine Learning and Web Development.
+- 🎓 Currently pursuing BTech in AIML.
+- 💻 Interested in Python Full Stack Development.
+- 🌱 Currently learning Python, Web Development and DSA.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 🚀 Building projects to improve my programming skills.
 - 🎯 Working towards becoming a skilled software developer.
 
-🛠️ Technologies & Tools
+## 🛠️ Languages and Tools
 
-- Programming: C, Python, Java
-- Web Development: HTML, CSS, JavaScript
-- Database: SQL
-- Tools: VS Code, Git, GitHub
-- ## 🛠️ Languages and Tools
-
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode" />
 </p>
 
-📚 Currently Learning
+## 📚 Currently Learning
 
 - Python Full Stack Development
-- Git and GitHub
+- FastAPI
 - Data Structures and Algorithms
 - Artificial Intelligence & Machine Learning
 
-🚀 My Projects
+## 🚀 My Projects
 
-- YouTube Clone – A web development project inspired by YouTube.
+- 🎬 YouTube Clone – Coming Soon!
 
-🎯 My Goals
+## 🎯 My Goals
 
 - Build real-world projects.
-- Improve my coding skills.
+- Improve problem-solving skills.
 - Contribute to open-source projects.
 - Get internship opportunities.
 
 ## 🔥 GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=bhaavani-kusuluri&theme=tokyonight)
--
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bhaavani-kusuluri&theme=tokyonight" alt="GitHub Streak" />
+</p>
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [https://www.linkedin.com/in/bhaavani-kusuluri-307305394?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- 🐙 GitHub: [My GitHub](https://github.com/bhaavani-kusuluri)
-- 📧 Email: bhaavanikusuluri@gmail.com
+<p align="left">
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/bhaavani-kusuluri">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-✨ Learning every day, building step by step
+---
+
+<p align="center">
+  ✨ Learning every day, building step by step! 💜
+</p>
