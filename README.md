@@ -1,4 +1,7 @@
 ![Bhaavani's GitHub Banner](github-banner.png.jpeg)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;BTech+AIML+Student;Aspiring+Python+Full+Stack+Developer;Always+Learning%2C+Always+Building!" />
+</p>
 Hi there, I'm Bhaavani! 👋
 
 🎓 BTech Student | Artificial Intelligence & Machine Learning
