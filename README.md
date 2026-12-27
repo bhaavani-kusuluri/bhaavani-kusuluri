@@ -22,6 +22,11 @@ Hi there, I'm Bhaavani! 👋
 - Web Development: HTML, CSS, JavaScript
 - Database: SQL
 - Tools: VS Code, Git, GitHub
+- ## 🛠️ Languages and Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode" />
+</p>
 
 📚 Currently Learning
 
