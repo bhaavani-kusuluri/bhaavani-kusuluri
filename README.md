@@ -57,4 +57,13 @@ Hi there, I'm Bhaavani! 👋
 ## 🌐 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/bhaavani-kusuluri-307305394?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- ## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bhaavani-kusuluri&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bhaavani-kusuluri&layout=compact&theme=tokyonight)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=bhaavani-kusuluri&theme=tokyonight)
 -
