@@ -1,4 +1,3 @@
-![Bhaavani's GitHub Banner](github-banner.png.jpeg)
 <p align="center">
   <img src="github-banner.png.jpeg" width="100%" alt="Bhaavani GitHub Banner" />
 </p>
