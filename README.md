@@ -1,4 +1,4 @@
-![Bhaavani's GitHub Banner](github-banner.png)
+![Bhaavani's GitHub Banner](github-banner.png.jpeg)
 Hi there, I'm Bhaavani! 👋
 
 🎓 BTech Student | Artificial Intelligence & Machine Learning
