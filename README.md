@@ -1,3 +1,5 @@
+![Bhaavani's GitHub Banner]
+(github-banner.png.jpeg)
 <h1 align="center">Hi 👋, I'm Bhaavani</h1>
 
 <p align="center">
