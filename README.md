@@ -63,9 +63,12 @@ Hi there, I'm Bhaavani! 👋
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 🌐 Connect With Me
+## 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/bhaavani-kusuluri-307305394?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 💼 LinkedIn: [https://www.linkedin.com/in/bhaavani-kusuluri-307305394?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- 🐙 GitHub: [My GitHub](https://github.com/bhaavani-kusuluri)
+- 📧 Email: bhaavanikusuluri@gmail.com
+-
 - ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bhaavani-kusuluri&show_icons=true&theme=tokyonight)
