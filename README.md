@@ -1,16 +1,44 @@
-## Hi there 👋
+Hi there, I'm Bhaavani! 👋
 
-<!--
-**bhaavani-kusuluri/bhaavani-kusuluri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Student | Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+💻 Aspiring Python Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🙋‍♀️ About Me
+
+- 🎓 I'm currently pursuing BTech in AIML.
+- 🌱 Learning Python Full Stack Development.
+- 💡 Interested in Artificial Intelligence, Machine Learning and Web Development.
+- 🚀 Building projects to improve my programming skills.
+- 🎯 Working towards becoming a skilled software developer.
+
+🛠️ Technologies & Tools
+
+- Programming: C, Python, Java
+- Web Development: HTML, CSS, JavaScript
+- Database: SQL
+- Tools: VS Code, Git, GitHub
+
+📚 Currently Learning
+
+- Python Full Stack Development
+- Git and GitHub
+- Data Structures and Algorithms
+- Artificial Intelligence & Machine Learning
+
+🚀 My Projects
+
+- YouTube Clone – A web development project inspired by YouTube.
+
+🎯 My Goals
+
+- Build real-world projects.
+- Improve my coding skills.
+- Contribute to open-source projects.
+- Get internship opportunities.
+
+🤝 Connect With Me
+
+- GitHub: https://github.com/bhaavani-kusuluri
+
+✨ Learning every day, building step by step!
