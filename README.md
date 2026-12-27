@@ -27,11 +27,7 @@ Hi there, I'm Bhaavani! 👋
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode" />
 </p>
-## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bhaavani-kusuluri&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bhaavani-kusuluri&layout=compact&theme=tokyonight)
 📚 Currently Learning
 
 - Python Full Stack Development
