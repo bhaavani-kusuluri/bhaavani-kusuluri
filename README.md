@@ -1,4 +1,8 @@
 ![Bhaavani's GitHub Banner](github-banner.png.jpeg)
+<p align="center">
+  <img src="github-banner.png.jpeg" width="100%" alt="Bhaavani GitHub Banner" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Bhaavani</h1>
 
 <p align="center">
@@ -20,8 +24,8 @@
 
 ## 🛠️ Languages and Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode" alt="Languages and Tools" />
 </p>
 
 ## 📚 Currently Learning
@@ -50,7 +54,7 @@
 
 ## 🤝 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/bhaavani-kusuluri-307305394?utm_source=share_via&utm_content=profile&utm_medium=member_android">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
