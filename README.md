@@ -32,9 +32,6 @@ Hi there, I'm Bhaavani! 👋
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bhaavani-kusuluri&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bhaavani-kusuluri&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=bhaavani-kusuluri&theme=tokyonight)
-
 📚 Currently Learning
 
 - Python Full Stack Development
