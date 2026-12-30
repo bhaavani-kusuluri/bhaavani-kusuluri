@@ -36,7 +36,7 @@
 
 ## 🚀 My Projects
 
-- 🎬 YouTube Clone – Coming Soon!
+- 🎬 YouTube Clone
 
 ## 🎯 My Goals
 
